@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="灵匣 AdVault · 广告素材与落地页归档台 Chrome 扩展隐私政策，说明本地归档库、跨站媒体下载、可选第三方同步与 Pro 离线授权的数据处理方式。">
+  <title>灵匣 AdVault · 广告素材与落地页归档台隐私政策</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; color: #191c18; background: #f6f4ee; }
+    body { margin: 0; }
+    main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; line-height: 1.8; overflow-wrap: anywhere; }
+    header { border-bottom: 1px solid #d4d0c4; padding-bottom: 1rem; }
+    h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.3; }
+    h2 { margin: 1.8rem 0 .45rem; font-size: 1.2rem; }
+    p { margin: .45rem 0; }
+    a { color: #c74b10; }
+    .date { color: #5f655a; margin-top: .75rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>灵匣 AdVault · 广告素材与落地页归档台隐私政策</h1>
+      <p class="date">适用版本 1.0.0 · 最后更新：2026-12-14</p>
+    </header>
+    <section>
+      <h2>采集与本地素材库</h2>
+      <p>当你主动点击扩展采集按钮、快捷键、右键菜单或你主动开启的页面归档按钮时，扩展会处理你选定的网页与公开广告素材。按操作类型，本地归档库可能保存来源网址、落地页网址、广告主或页面标题、保存时间、广告文案、页面技术栈与像素特征、你选择离线保存的视频或图片文件、页面截图快照，以及你自行填写的拆解笔记、评分、标签、看板与界面设置。扩展使用这些数据为你提供检索、分类、复盘与导出功能。</p>
+      <p>所有归档内容默认保存在你当前浏览器的本地 IndexedDB 存储中。扩展不在后台记录无关浏览历史，不向开发者服务器上传你的素材库内容，也不植入任何广告或第三方统计追踪脚本。</p>
+    </section>
+    <section>
+      <h2>跨站媒体请求与可选第三方同步</h2>
+      <p>当你主动勾选离线保存跨站视频或图片时，扩展会按需请求对应媒体域名权限并向该来源发送下载请求（不附带浏览器登录凭据）。当你主动在设置中填入你自己的飞书群机器人 Webhook 地址或 Notion Integration 凭据并点击推送时，浏览器会直接向飞书（<code>open.feishu.cn</code>）或 Notion（<code>api.notion.com</code>）发送你选定的素材卡片；相关凭据仅保存在你的本地浏览器中。</p>
+    </section>
+    <section>
+      <h2>Pro 订阅离线授权</h2>
+      <p>基础功能免登录运行。Pro 订阅在当前浏览器本地生成并保存随机安装标识（<code>ad-vault:&lt;UUID&gt;</code>），使用非对称数字签名在本地离线校验授权码并保存授权状态。购买订阅时，你可主动将该标识发送给销售方以签发定期授权码。扩展不会自动外发该标识，也不读取任何支付凭据。</p>
+    </section>
+    <section>
+      <h2>导出、删除与有限使用承诺</h2>
+      <p>你可以随时在灵感库中删除任意素材，或将其导出为本地文件（CSV、JSON、HTML）。卸载扩展或清除扩展存储数据会一并移除当前浏览器配置中的归档内容与授权记录。</p>
+      <p>我们不会出售上述任何用户数据，也不会将其用于个性化广告投放、信用评估或放贷。本扩展对用户数据的处理严格遵循 Chrome 应用商店用户数据政策及其有限使用（Limited Use）要求。</p>
+    </section>
+    <section>
+      <h2>隐私联系</h2>
+      <p>如有任何隐私相关疑问，可通过发布者公开邮箱联系：<a href="mailto:winsoncheung9012@gmail.com">winsoncheung9012@gmail.com</a>。</p>
+    </section>
+  </main>
+</body>
+</html>
